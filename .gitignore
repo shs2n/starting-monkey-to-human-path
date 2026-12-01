@@ -1,0 +1,13 @@
+# Папки сборки и IDE
+target/
+out/
+.idea/
+*.iml
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
